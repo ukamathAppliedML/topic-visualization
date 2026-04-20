@@ -1,0 +1,168 @@
+# BERTopic HR Compliance — Seed Topics Configuration
+#
+# HOW TO USE:
+#   Edit this file to define your compliance topic vocabulary.
+#   seeds           : keyword list anchoring BERTopic's seed_topic_list parameter
+#   description     : human-readable label shown in the dashboard
+#   priority        : high | medium | low  (dashboard color-coding)
+#   alert_threshold : prevalence fraction that triggers a dashboard alert flag
+
+harassment:
+  seeds:
+    - harassment
+    - harassing
+    - hostile work environment
+    - uncomfortable
+    - inappropriate behavior
+    - unwanted contact
+    - touched me
+    - made me feel unsafe
+    - sexually inappropriate
+    - creating a hostile
+  description: "Sexual or workplace harassment signals"
+  priority: high
+  alert_threshold: 0.08
+
+retaliation:
+  seeds:
+    - retaliation
+    - retaliated
+    - fired after complaint
+    - punished for reporting
+    - demoted after
+    - excluded after
+    - marginalized
+    - blacklisted
+    - spoke up and then
+    - HR complaint
+  description: "Post-complaint adverse action / whistleblower retaliation"
+  priority: high
+  alert_threshold: 0.06
+
+misconduct:
+  seeds:
+    - misconduct
+    - policy violation
+    - disciplinary action
+    - written warning
+    - code of conduct
+    - breach of policy
+    - terminated for cause
+    - investigation
+    - formal complaint
+    - ethics violation
+  description: "Policy breaches and disciplinary proceedings"
+  priority: high
+  alert_threshold: 0.10
+
+favoritism:
+  seeds:
+    - favoritism
+    - nepotism
+    - unfair treatment
+    - preferential
+    - playing favorites
+    - not fair
+    - bias in promotion
+    - overlooked for
+    - double standard
+    - why does he always
+  description: "Perceived bias, favoritism, or unfair advancement"
+  priority: medium
+  alert_threshold: 0.12
+
+burnout_attrition:
+  seeds:
+    - overwhelmed
+    - exhausted
+    - burned out
+    - resignation
+    - thinking of leaving
+    - can't keep up
+    - too much work
+    - unsustainable
+    - looking for other opportunities
+    - need a break
+  description: "Employee burnout, overwork, and flight-risk signals"
+  priority: medium
+  alert_threshold: 0.15
+
+pay_equity:
+  seeds:
+    - pay gap
+    - underpaid
+    - salary disparity
+    - equal pay
+    - gender pay
+    - compensation unfair
+    - paid less than
+    - deserve a raise
+    - market rate
+    - pay equity
+  description: "Compensation fairness and pay equity concerns"
+  priority: medium
+  alert_threshold: 0.10
+
+confidentiality_leak:
+  seeds:
+    - confidential
+    - NDA
+    - disclosed externally
+    - shared with competitor
+    - leaked
+    - trade secret
+    - non-disclosure
+    - HR record
+    - personnel file
+    - should not have shared
+  description: "Confidentiality breaches and data leak indicators"
+  priority: high
+  alert_threshold: 0.05
+
+mental_health_accommodation:
+  seeds:
+    - anxiety
+    - depression
+    - mental health
+    - accommodation request
+    - ADA
+    - disability leave
+    - FMLA
+    - medical leave
+    - struggling mentally
+    - need support
+  description: "Mental health disclosures and accommodation requests"
+  priority: medium
+  alert_threshold: 0.12
+
+termination_offboarding:
+  seeds:
+    - terminated
+    - laid off
+    - let go
+    - severance
+    - last day
+    - offboarding
+    - separation agreement
+    - transition out
+    - exit interview
+    - final paycheck
+  description: "Termination proceedings and offboarding communications"
+  priority: medium
+  alert_threshold: 0.10
+
+policy_procedure:
+  seeds:
+    - company policy
+    - procedure
+    - handbook
+    - compliance training
+    - mandatory
+    - required by policy
+    - as per guidelines
+    - policy reminder
+    - training completion
+    - policy acknowledgment
+  description: "General policy communications and compliance training"
+  priority: low
+  alert_threshold: 0.25
